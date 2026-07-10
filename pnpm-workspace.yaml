@@ -19,7 +19,7 @@ catalog:
   "@vitejs/plugin-react": "6.0.1"
   "@voidzero-dev/vite-plus-core": latest
   "babel-plugin-react-compiler": "1.0.0"
-  better-auth: 1.6.8
+  better-auth: 1.6.13
   better-result: "^2.8.2"
   defu: ^6.1.7
   loglayer: ^9.1.0
@@ -38,7 +38,7 @@ catalog:
 catalogMode: prefer
 catalogs:
   better-auth:
-    better-auth: 1.6.8
+    better-auth: 1.6.13
 
   drizzle:
     drizzle-kit: 1.0.0-rc.1
