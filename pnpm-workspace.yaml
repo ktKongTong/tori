@@ -45,7 +45,7 @@ catalogs:
     drizzle-orm: 1.0.0-rc.1
 
   hono:
-    "@hono/node-server": "2.0.0"
+    "@hono/node-server": "2.0.10"
     "@hono/standard-validator": 0.2.2
     "@hono/vite-dev-server": "0.25.3"
     hono: "^4.12.15"
